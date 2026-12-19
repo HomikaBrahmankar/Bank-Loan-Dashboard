@@ -36,7 +36,7 @@ Key questions such as: How much total amount has been funded and received overal
 the bank can make smarter and safer lending decisions. It helps them spot high-risk loans early and set stricter checks for borrowers with higher debt or lower credit grades, which can lower the number of unpaid loans. It also shows which terms and customer groups bring in the most reliable repayments, allowing the bank to promote safer 36-month loans and focus on steady borrowers like those consolidating debt or with 10+ years of work experience. Finally, tracking monthly trends and repayments in one place helps the bank manage its cash flow and plan ahead for busy year-end periods.
 
 9. Report Snapshots
-https://github.com/HomikaBrahmankar/Bank-Loan-Dashboard/blob/main/Summary%20Dashboard.png
+![Dashboard Preview ](https://github.com/HomikaBrahmankar/Bank-Loan-Dashboard/blob/main/Summary%20Dashboard.png)
 
 
 
